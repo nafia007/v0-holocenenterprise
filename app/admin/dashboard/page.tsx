@@ -9,6 +9,7 @@ import { Textarea } from "@/components/ui/textarea"
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card"
 import { toast } from "sonner"
 import { UploadDropzone } from "@uploadthing/react"
+import type { OurFileRouter } from "@/app/api/uploadthing/core"
 
 export default function AdminDashboard() {
   const [name, setName] = useState("")
@@ -75,9 +76,9 @@ export default function AdminDashboard() {
             </div>
             <div className="space-y-2">
               <Label>Upload Film</Label>
-              <UploadDropzone
+              <UploadDropzone<OurFileRouter, "filmUploader">
                 endpoint="filmUploader"
-                onClientUploadComplete={(res) => {
+                onClientUploadComplete={(res: any) => {
                   if (res && res.length > 0) {
                     setVideoUrl(res[0].url)
                     toast.success("Film uploaded successfully")

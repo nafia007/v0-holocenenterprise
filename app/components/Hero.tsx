@@ -30,8 +30,8 @@ export default function Hero() {
       color: string
 
       constructor() {
-        this.x = Math.random() * canvas.width
-        this.y = Math.random() * canvas.height
+        this.x = Math.random() * (canvas?.width || window.innerWidth)
+        this.y = Math.random() * (canvas?.height || window.innerHeight)
         this.size = Math.random() * 5 + 1
         this.speedX = Math.random() * 3 - 1.5
         this.speedY = Math.random() * 3 - 1.5
@@ -44,8 +44,8 @@ export default function Hero() {
 
         if (this.size > 0.2) this.size -= 0.1
 
-        if (this.x < 0 || this.x > canvas.width) this.speedX *= -1
-        if (this.y < 0 || this.y > canvas.height) this.speedY *= -1
+        if (this.x < 0 || this.x > (canvas?.width || window.innerWidth)) this.speedX *= -1
+        if (this.y < 0 || this.y > (canvas?.height || window.innerHeight)) this.speedY *= -1
       }
 
       draw() {
@@ -68,7 +68,7 @@ export default function Hero() {
     }
 
     function animate() {
-      if (!ctx) return
+      if (!ctx || !canvas) return
       ctx.clearRect(0, 0, canvas.width, canvas.height)
       for (let i = 0; i < particles.length; i++) {
         particles[i].update()
@@ -89,8 +89,10 @@ export default function Hero() {
     animate()
 
     const handleResize = () => {
-      canvas.width = window.innerWidth
-      canvas.height = window.innerHeight
+      if (canvas) {
+        canvas.width = window.innerWidth
+        canvas.height = window.innerHeight
+      }
     }
 
     window.addEventListener('resize', handleResize)

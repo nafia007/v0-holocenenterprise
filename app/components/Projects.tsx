@@ -20,7 +20,7 @@ const projects = [
     tags: ["AI GameShow", "Film Industry", "Media"],
   },
   {
-    title: "Digital Innovation Hub",
+    title: "African Traditional Herbs AI Chatbot",
     description: "Next-generation digital solutions and technological advancement",
     url: "https://khwa-ai-research.uwu.ai/",
     tags: ["Traditional Herbs", "AI", "Chatbot Agents"],

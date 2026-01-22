@@ -1,6 +1,6 @@
 'use server'
 
-import { sendMail } from '@sendgrid/mail'
+import sendMail from '@sendgrid/mail'
 
 sendMail.setApiKey(process.env.SENDGRID_API_KEY as string)
 
@@ -20,7 +20,7 @@ export async function sendContactEmail(formData: FormData) {
   }
 
   try {
-    await sendMail(content)
+    await sendMail.send(content)
     return { success: true, message: 'Email sent successfully' }
   } catch (error) {
     console.error('Error sending email:', error)
