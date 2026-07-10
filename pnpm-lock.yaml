@@ -43,7 +43,7 @@ importers:
         version: 18.2.7
       '@uploadthing/react':
         specifier: ^7.1.5
-        version: 7.1.5(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(react@18.2.0)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
+        version: 7.1.5(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(react@18.2.0)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
       class-variance-authority:
         specifier: ^0.7.0
         version: 0.7.0
@@ -61,7 +61,10 @@ importers:
         version: 12.0.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       h3:
         specifier: latest
-        version: 2.0.1-rc.23
+        version: 2.0.1-rc.24
+      jose:
+        specifier: 6.2.3
+        version: 6.2.3
       jsonwebtoken:
         specifier: ^9.0.2
         version: 9.0.2
@@ -112,13 +115,13 @@ importers:
         version: 5.1.6
       uploadthing:
         specifier: ^7.4.4
-        version: 7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3)
+        version: 7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3)
       viem:
         specifier: latest
         version: 2.55.0(bufferutil@4.1.0)(typescript@5.1.6)
       wagmi:
         specifier: ^2.5.7
-        version: 2.5.7(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(@tanstack/query-core@5.101.2)(@tanstack/react-query@5.101.2(react@18.2.0))(@types/react@18.2.17)(bufferutil@4.1.0)(encoding@0.1.13)(react-dom@18.2.0(react@18.2.0))(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0))(react@18.2.0)(typescript@5.1.6)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))(viem@2.55.0(bufferutil@4.1.0)(typescript@5.1.6))
+        version: 2.5.7(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(@tanstack/query-core@5.101.2)(@tanstack/react-query@5.101.2(react@18.2.0))(@types/react@18.2.17)(bufferutil@4.1.0)(encoding@0.1.13)(react-dom@18.2.0(react@18.2.0))(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0))(react@18.2.0)(typescript@5.1.6)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))(viem@2.55.0(bufferutil@4.1.0)(typescript@5.1.6))
     devDependencies:
       autoprefixer:
         specifier: ^10.4.14
@@ -2471,8 +2474,8 @@ packages:
   h3@1.15.11:
     resolution: {integrity: sha512-L3THSe2MPeBwgIZVSH5zLdBBU90TOxarvhK9d04IDY2AmVS8j2Jz2LIWtwsGOU3lu2I5jCN7FNvVfY2+XyF+mg==}
 
-  h3@2.0.1-rc.23:
-    resolution: {integrity: sha512-WeWSA0zoL9yWSffB0XMEf1v2zNvvRq4eevFX9xd8jZV5QSYTh6VcLTlR1cv/FusD4eRYHkHeXD9hksTmzgufsQ==}
+  h3@2.0.1-rc.24:
+    resolution: {integrity: sha512-saxpbF+/oPUCVvdkrcjiXhH5b7US1tul9qe0w9t6FMMBXYeuTB1tPxSEY8AFsA6g9sT8VmQGN7jERxdX5ew1Ow==}
     engines: {node: '>=20.11.1'}
     hasBin: true
     peerDependencies:
@@ -2823,6 +2826,9 @@ packages:
 
   jose@4.15.9:
     resolution: {integrity: sha512-1vUQX+IdDMVPj4k8kOxgUqlcK518yluMuGZwqlr44FS1ppZB/5GWh4rZG89erpOBOJjU/OBsnCVFfapsRz6nEA==}
+
+  jose@6.2.3:
+    resolution: {integrity: sha512-YYVDInQKFJfR/xa3ojUTl8c2KoTwiL1R5Wg9YCydwH0x0B9grbzlg5HC7mMjCtUJjbQ/YnGEZIhI5tCgfTb4Hw==}
 
   js-sha3@0.8.0:
     resolution: {integrity: sha512-gF1cRrHhIzNfToc802P800N8PpXS+evLLXfsVpowqmAFR9uwbi89WvXg2QspOmXL8QL86J4T1EpFu+yUkwJY3Q==}
@@ -6186,12 +6192,12 @@ snapshots:
 
   '@uploadthing/mime-types@0.3.4': {}
 
-  '@uploadthing/react@7.1.5(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(react@18.2.0)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))':
+  '@uploadthing/react@7.1.5(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(react@18.2.0)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))':
     dependencies:
       '@uploadthing/shared': 7.1.5
       file-selector: 0.6.0
       react: 18.2.0
-      uploadthing: 7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3)
+      uploadthing: 7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3)
     optionalDependencies:
       next: 13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
 
@@ -6206,14 +6212,14 @@ snapshots:
       d3-selection: 3.0.0
       d3-transition: 3.0.1(d3-selection@3.0.0)
 
-  '@wagmi/connectors@4.1.14(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(@types/react@18.2.17)(@wagmi/core@2.6.5(@tanstack/query-core@5.101.2)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)(typescript@5.1.6)(viem@2.55.0(bufferutil@4.1.0)(typescript@5.1.6)))(bufferutil@4.1.0)(encoding@0.1.13)(react-dom@18.2.0(react@18.2.0))(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0))(react@18.2.0)(typescript@5.1.6)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))(viem@2.55.0(bufferutil@4.1.0)(typescript@5.1.6))':
+  '@wagmi/connectors@4.1.14(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(@types/react@18.2.17)(@wagmi/core@2.6.5(@tanstack/query-core@5.101.2)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)(typescript@5.1.6)(viem@2.55.0(bufferutil@4.1.0)(typescript@5.1.6)))(bufferutil@4.1.0)(encoding@0.1.13)(react-dom@18.2.0(react@18.2.0))(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0))(react@18.2.0)(typescript@5.1.6)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))(viem@2.55.0(bufferutil@4.1.0)(typescript@5.1.6))':
     dependencies:
       '@coinbase/wallet-sdk': 3.9.1
       '@metamask/sdk': 0.14.3(@types/react@18.2.17)(bufferutil@4.1.0)(encoding@0.1.13)(react-dom@18.2.0(react@18.2.0))(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0))(react@18.2.0)
       '@safe-global/safe-apps-provider': 0.18.1(bufferutil@4.1.0)(typescript@5.1.6)
       '@safe-global/safe-apps-sdk': 8.1.0(bufferutil@4.1.0)(typescript@5.1.6)
       '@wagmi/core': 2.6.5(@tanstack/query-core@5.101.2)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)(typescript@5.1.6)(viem@2.55.0(bufferutil@4.1.0)(typescript@5.1.6))
-      '@walletconnect/ethereum-provider': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(@types/react@18.2.17)(bufferutil@4.1.0)(encoding@0.1.13)(react@18.2.0)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
+      '@walletconnect/ethereum-provider': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(@types/react@18.2.17)(bufferutil@4.1.0)(encoding@0.1.13)(react@18.2.0)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
       '@walletconnect/modal': 2.6.2(@types/react@18.2.17)(react@18.2.0)
       viem: 2.55.0(bufferutil@4.1.0)(typescript@5.1.6)
     optionalDependencies:
@@ -6267,21 +6273,21 @@ snapshots:
       - utf-8-validate
       - zod
 
-  '@walletconnect/core@2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(bufferutil@4.1.0)(encoding@0.1.13)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))':
+  '@walletconnect/core@2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(bufferutil@4.1.0)(encoding@0.1.13)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))':
     dependencies:
       '@walletconnect/heartbeat': 1.2.1
       '@walletconnect/jsonrpc-provider': 1.0.13
       '@walletconnect/jsonrpc-types': 1.0.3
       '@walletconnect/jsonrpc-utils': 1.0.8
       '@walletconnect/jsonrpc-ws-connection': 1.0.14(bufferutil@4.1.0)
-      '@walletconnect/keyvaluestorage': 1.1.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
+      '@walletconnect/keyvaluestorage': 1.1.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
       '@walletconnect/logger': 2.1.3
       '@walletconnect/relay-api': 1.0.11
       '@walletconnect/relay-auth': 1.1.0
       '@walletconnect/safe-json': 1.0.2
       '@walletconnect/time': 1.0.2
-      '@walletconnect/types': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
-      '@walletconnect/utils': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
+      '@walletconnect/types': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
+      '@walletconnect/utils': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
       events: 3.3.0
       isomorphic-unfetch: 3.1.0(encoding@0.1.13)
       lodash.isequal: 4.5.0
@@ -6314,17 +6320,17 @@ snapshots:
     dependencies:
       tslib: 1.14.1
 
-  '@walletconnect/ethereum-provider@2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(@types/react@18.2.17)(bufferutil@4.1.0)(encoding@0.1.13)(react@18.2.0)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))':
+  '@walletconnect/ethereum-provider@2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(@types/react@18.2.17)(bufferutil@4.1.0)(encoding@0.1.13)(react@18.2.0)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))':
     dependencies:
       '@walletconnect/jsonrpc-http-connection': 1.0.8(encoding@0.1.13)
       '@walletconnect/jsonrpc-provider': 1.0.14
       '@walletconnect/jsonrpc-types': 1.0.4
       '@walletconnect/jsonrpc-utils': 1.0.8
       '@walletconnect/modal': 2.6.2(@types/react@18.2.17)(react@18.2.0)
-      '@walletconnect/sign-client': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(bufferutil@4.1.0)(encoding@0.1.13)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
-      '@walletconnect/types': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
-      '@walletconnect/universal-provider': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(bufferutil@4.1.0)(encoding@0.1.13)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
-      '@walletconnect/utils': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
+      '@walletconnect/sign-client': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(bufferutil@4.1.0)(encoding@0.1.13)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
+      '@walletconnect/types': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
+      '@walletconnect/universal-provider': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(bufferutil@4.1.0)(encoding@0.1.13)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
+      '@walletconnect/utils': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
       events: 3.3.0
     transitivePeerDependencies:
       - '@azure/app-configuration'
@@ -6410,11 +6416,11 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@walletconnect/keyvaluestorage@1.1.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))':
+  '@walletconnect/keyvaluestorage@1.1.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))':
     dependencies:
       '@walletconnect/safe-json': 1.0.2
       idb-keyval: 6.3.0
-      unstorage: 1.17.5(idb-keyval@6.3.0)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
+      unstorage: 1.17.5(idb-keyval@6.3.0)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
     optionalDependencies:
       '@react-native-async-storage/async-storage': 1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0))
     transitivePeerDependencies:
@@ -6483,16 +6489,16 @@ snapshots:
     dependencies:
       tslib: 1.14.1
 
-  '@walletconnect/sign-client@2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(bufferutil@4.1.0)(encoding@0.1.13)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))':
+  '@walletconnect/sign-client@2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(bufferutil@4.1.0)(encoding@0.1.13)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))':
     dependencies:
-      '@walletconnect/core': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(bufferutil@4.1.0)(encoding@0.1.13)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
+      '@walletconnect/core': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(bufferutil@4.1.0)(encoding@0.1.13)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
       '@walletconnect/events': 1.0.1
       '@walletconnect/heartbeat': 1.2.1
       '@walletconnect/jsonrpc-utils': 1.0.8
       '@walletconnect/logger': 2.1.3
       '@walletconnect/time': 1.0.2
-      '@walletconnect/types': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
-      '@walletconnect/utils': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
+      '@walletconnect/types': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
+      '@walletconnect/utils': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
       events: 3.3.0
     transitivePeerDependencies:
       - '@azure/app-configuration'
@@ -6522,12 +6528,12 @@ snapshots:
     dependencies:
       tslib: 1.14.1
 
-  '@walletconnect/types@2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))':
+  '@walletconnect/types@2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))':
     dependencies:
       '@walletconnect/events': 1.0.1
       '@walletconnect/heartbeat': 1.2.1
       '@walletconnect/jsonrpc-types': 1.0.3
-      '@walletconnect/keyvaluestorage': 1.1.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
+      '@walletconnect/keyvaluestorage': 1.1.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
       '@walletconnect/logger': 2.1.3
       events: 3.3.0
     transitivePeerDependencies:
@@ -6551,16 +6557,16 @@ snapshots:
       - ioredis
       - uploadthing
 
-  '@walletconnect/universal-provider@2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(bufferutil@4.1.0)(encoding@0.1.13)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))':
+  '@walletconnect/universal-provider@2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(bufferutil@4.1.0)(encoding@0.1.13)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))':
     dependencies:
       '@walletconnect/jsonrpc-http-connection': 1.0.8(encoding@0.1.13)
       '@walletconnect/jsonrpc-provider': 1.0.13
       '@walletconnect/jsonrpc-types': 1.0.4
       '@walletconnect/jsonrpc-utils': 1.0.8
       '@walletconnect/logger': 2.1.3
-      '@walletconnect/sign-client': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(bufferutil@4.1.0)(encoding@0.1.13)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
-      '@walletconnect/types': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
-      '@walletconnect/utils': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
+      '@walletconnect/sign-client': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(bufferutil@4.1.0)(encoding@0.1.13)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
+      '@walletconnect/types': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
+      '@walletconnect/utils': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
       events: 3.3.0
     transitivePeerDependencies:
       - '@azure/app-configuration'
@@ -6586,7 +6592,7 @@ snapshots:
       - uploadthing
       - utf-8-validate
 
-  '@walletconnect/utils@2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))':
+  '@walletconnect/utils@2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))':
     dependencies:
       '@stablelib/chacha20poly1305': 1.0.1
       '@stablelib/hkdf': 1.0.1
@@ -6596,7 +6602,7 @@ snapshots:
       '@walletconnect/relay-api': 1.0.11
       '@walletconnect/safe-json': 1.0.2
       '@walletconnect/time': 1.0.2
-      '@walletconnect/types': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
+      '@walletconnect/types': 2.11.1(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))
       '@walletconnect/window-getters': 1.0.1
       '@walletconnect/window-metadata': 1.0.1
       detect-browser: 5.3.0
@@ -7794,7 +7800,7 @@ snapshots:
       ufo: 1.6.3
       uncrypto: 0.1.3
 
-  h3@2.0.1-rc.23:
+  h3@2.0.1-rc.24:
     dependencies:
       rou3: 0.9.1
       srvx: 0.11.21
@@ -8230,6 +8236,8 @@ snapshots:
   jiti@1.21.7: {}
 
   jose@4.15.9: {}
+
+  jose@6.2.3: {}
 
   js-sha3@0.8.0: {}
 
@@ -9915,7 +9923,7 @@ snapshots:
 
   unpipe@1.0.0: {}
 
-  unstorage@1.17.5(idb-keyval@6.3.0)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3)):
+  unstorage@1.17.5(idb-keyval@6.3.0)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3)):
     dependencies:
       anymatch: 3.1.3
       chokidar: 5.0.0
@@ -9927,7 +9935,7 @@ snapshots:
       ufo: 1.6.3
     optionalDependencies:
       idb-keyval: 6.3.0
-      uploadthing: 7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3)
+      uploadthing: 7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3)
 
   update-browserslist-db@1.2.3(browserslist@4.28.1):
     dependencies:
@@ -9935,7 +9943,7 @@ snapshots:
       escalade: 3.2.0
       picocolors: 1.1.1
 
-  uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3):
+  uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3):
     dependencies:
       '@effect/platform': 0.70.7(effect@3.11.5)
       '@standard-schema/spec': 1.0.0-beta.3
@@ -9944,7 +9952,7 @@ snapshots:
       effect: 3.11.5
     optionalDependencies:
       express: 5.2.1
-      h3: 2.0.1-rc.23
+      h3: 2.0.1-rc.24
       next: 13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       tailwindcss: 3.3.3
 
@@ -10046,10 +10054,10 @@ snapshots:
 
   void-elements@3.1.0: {}
 
-  wagmi@2.5.7(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(@tanstack/query-core@5.101.2)(@tanstack/react-query@5.101.2(react@18.2.0))(@types/react@18.2.17)(bufferutil@4.1.0)(encoding@0.1.13)(react-dom@18.2.0(react@18.2.0))(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0))(react@18.2.0)(typescript@5.1.6)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))(viem@2.55.0(bufferutil@4.1.0)(typescript@5.1.6)):
+  wagmi@2.5.7(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(@tanstack/query-core@5.101.2)(@tanstack/react-query@5.101.2(react@18.2.0))(@types/react@18.2.17)(bufferutil@4.1.0)(encoding@0.1.13)(react-dom@18.2.0(react@18.2.0))(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0))(react@18.2.0)(typescript@5.1.6)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))(viem@2.55.0(bufferutil@4.1.0)(typescript@5.1.6)):
     dependencies:
       '@tanstack/react-query': 5.101.2(react@18.2.0)
-      '@wagmi/connectors': 4.1.14(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(@types/react@18.2.17)(@wagmi/core@2.6.5(@tanstack/query-core@5.101.2)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)(typescript@5.1.6)(viem@2.55.0(bufferutil@4.1.0)(typescript@5.1.6)))(bufferutil@4.1.0)(encoding@0.1.13)(react-dom@18.2.0(react@18.2.0))(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0))(react@18.2.0)(typescript@5.1.6)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.23)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))(viem@2.55.0(bufferutil@4.1.0)(typescript@5.1.6))
+      '@wagmi/connectors': 4.1.14(@react-native-async-storage/async-storage@1.24.0(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)))(@types/react@18.2.17)(@wagmi/core@2.6.5(@tanstack/query-core@5.101.2)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)(typescript@5.1.6)(viem@2.55.0(bufferutil@4.1.0)(typescript@5.1.6)))(bufferutil@4.1.0)(encoding@0.1.13)(react-dom@18.2.0(react@18.2.0))(react-native@0.86.0(@babel/core@7.29.7)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0))(react@18.2.0)(typescript@5.1.6)(uploadthing@7.4.4(express@5.2.1)(h3@2.0.1-rc.24)(next@13.4.12(@babel/core@7.29.7)(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(tailwindcss@3.3.3))(viem@2.55.0(bufferutil@4.1.0)(typescript@5.1.6))
       '@wagmi/core': 2.6.5(@tanstack/query-core@5.101.2)(@types/react@18.2.17)(bufferutil@4.1.0)(react@18.2.0)(typescript@5.1.6)(viem@2.55.0(bufferutil@4.1.0)(typescript@5.1.6))
       react: 18.2.0
       use-sync-external-store: 1.2.0(react@18.2.0)

@@ -27,6 +27,7 @@
     "express": "latest",
     "framer-motion": "^12.0.0",
     "h3": "latest",
+    "jose": "6.2.3",
     "jsonwebtoken": "^9.0.2",
     "lru-cache": "11.5.2",
     "lucide-react": "^0.263.1",
