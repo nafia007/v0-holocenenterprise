@@ -3,7 +3,6 @@ import type { Metadata } from 'next'
 import { Inter } from 'next/font/google'
 import { ThemeProvider } from './contexts/ThemeContext'
 import { Toaster } from "@/components/ui/sonner"
-import { ThemeProvider as NextThemesProvider } from "next-themes"
 
 const inter = Inter({ subsets: ['latin'] })
 
@@ -22,10 +21,8 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <body className={inter.className}>
         <ThemeProvider>
-          <NextThemesProvider attribute="class" defaultTheme="system" enableSystem>
-            {children}
-            <Toaster />
-          </NextThemesProvider>
+          {children}
+          <Toaster />
         </ThemeProvider>
       </body>
     </html>

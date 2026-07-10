@@ -32,7 +32,7 @@ export default function Navbar() {
     { href: "/about", label: "About" },
     { href: "https://www.muse.place/tribal-alchemy1", label: "Metaverse", external: true },
     { href: "/showreel", label: "AI Showreel", icon: <Film className="w-4 h-4 mr-2" /> },
-    { href: "https://haccfilm.crd.co/", label: "HACC", external: true },
+    { href: "https://hacc.uwu.ai/", label: "HACC", external: true },
     { href: "https://holocenefilmscontact.uwu.ai/", label: "Contact", external: true },
   ]
 

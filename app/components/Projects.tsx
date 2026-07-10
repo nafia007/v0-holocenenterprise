@@ -7,29 +7,29 @@ import { Card, CardHeader, CardTitle, CardDescription, CardContent } from "@/com
 
 const projects = [
   {
-    title: "African Film DAO Submissions",
+    title: "Holocene RWA",
     description:
-      "Revolutionizing the film industry through tokenization of intellectual property, enabling fractional ownership and transparent royalty distribution",
-    url: "https://afd-submissions.uwu.ai/",
-    tags: ["Tokenization", "IP", "Film Industry"],
+      "Tokenizing real-world assets in the film industry, enabling fractional ownership and transparent, on-chain royalty distribution",
+    url: "https://holocene-rwa.uwu.ai/",
+    tags: ["RWA", "Tokenization", "Film Industry"],
   },
   {
-    title: "Carbon vs Cortex",
-    description: "AI Game that challenges players to navigate a virtual world filled with environmental hazards and opportunities",
-    url: "https://cognitive-league-cmxtc42.public.builtwithrocket.new/#balance",
-    tags: ["AI GameShow", "Film Industry", "Media"],
-  },
-  {
-    title: "African Traditional Herbs AI Chatbot",
-    description: "Next-generation digital solutions and technological advancement",
-    url: "https://khwa-ai-research.uwu.ai/",
-    tags: ["Traditional Herbs", "AI", "Chatbot Agents"],
+    title: "Timeline",
+    description: "A blockchain-powered platform for tracking and preserving milestones across the creative journey",
+    url: "https://timeline.uwu.ai/",
+    tags: ["Blockchain", "Web3", "DApps"],
   },
   {
     title: "African Film DAO",
     description: "Advanced financial and digital networking platform for the African film industry",
-    url: "https://afdtoken.uwu.ai/",
-    tags: ["Finance", "Blockchain", "Film"],
+    url: "https://africanfilmdao.uwu.ai/",
+    tags: ["DAO", "Finance", "Film"],
+  },
+  {
+    title: "Khwa-AI",
+    description: "AI research initiative dedicated to preserving Indigenous knowledge and advancing ethical AI",
+    url: "https://khwa-ai-research.uwu.ai/",
+    tags: ["AI", "Research", "Indigenous"],
   },
 ]
 
