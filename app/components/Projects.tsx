@@ -7,29 +7,29 @@ import { Card, CardHeader, CardTitle, CardDescription, CardContent } from "@/com
 
 const projects = [
   {
-    title: "Holocene Films IP Marketplace",
+    title: "Holocene RWA",
     description:
-      "Revolutionizing the film industry through tokenization of intellectual property, enabling fractional ownership and transparent royalty distribution",
-    url: "https://holoceneipmarketplace.lovable.app/",
-    tags: ["Tokenization", "IP", "Film Industry"],
+      "Tokenizing real-world assets in the film industry, enabling fractional ownership and transparent, on-chain royalty distribution",
+    url: "https://holocene-rwa.uwu.ai/",
+    tags: ["RWA", "Tokenization", "Film Industry"],
   },
   {
-    title: "Blockchain Integration",
-    description: "Web3 development and blockchain integration showcase",
-    url: "https://b_i2igibsopyl.v0.build/",
+    title: "Timeline",
+    description: "A blockchain-powered platform for tracking and preserving milestones across the creative journey",
+    url: "https://timeline.uwu.ai/",
     tags: ["Blockchain", "Web3", "DApps"],
-  },
-  {
-    title: "Digital Innovation Hub",
-    description: "Next-generation digital solutions and technological advancement",
-    url: "https://holoceneai.netlify.app/",
-    tags: ["Innovation", "Tech", "Digital"],
   },
   {
     title: "African Film DAO",
     description: "Advanced financial and digital networking platform for the African film industry",
-    url: "https://afdtoken.uwu.ai/",
-    tags: ["Finance", "Blockchain", "Film"],
+    url: "https://africanfilmdao.uwu.ai/",
+    tags: ["DAO", "Finance", "Film"],
+  },
+  {
+    title: "Khwa-AI",
+    description: "AI research initiative dedicated to preserving Indigenous knowledge and advancing ethical AI",
+    url: "https://khwa-ai-research.uwu.ai/",
+    tags: ["AI", "Research", "Indigenous"],
   },
 ]
 
