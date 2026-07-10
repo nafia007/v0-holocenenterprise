@@ -22,7 +22,7 @@ export async function POST(request: Request) {
 
     return NextResponse.json({ success: true })
   } catch (error) {
-    if (error instanceof Error && error.message.includes("Rate limit exceeded")) {
+    if (error.message.includes("Rate limit exceeded")) {
       return NextResponse.json({ error: "Rate limit exceeded" }, { status: 429 })
     }
     return NextResponse.json({ error: "Internal Server Error" }, { status: 500 })

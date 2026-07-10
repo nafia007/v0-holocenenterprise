@@ -12,8 +12,7 @@ export async function POST(request: Request) {
   if (username === "admin" && password === "password") {
     const token = sign({ username }, JWT_SECRET, { expiresIn: "1h" })
 
-    const cookieStore = await cookies()
-    cookieStore.set("admin_token", token, {
+    cookies().set("admin_token", token, {
       httpOnly: true,
       secure: process.env.NODE_ENV === "production",
       sameSite: "strict",

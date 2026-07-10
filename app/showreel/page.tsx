@@ -23,15 +23,12 @@ export default function ShowreelPage() {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="aspect-video w-full max-w-4xl mx-auto rounded-lg overflow-hidden shadow-2xl"
         >
-          <video
-            src="https://skiy9cizul.ufs.sh/f/kOxGBlH1ZBglFSigNA1SKXoYthUFNHjkDOmrQIlWyJn3B0dR"
+          <iframe
+            src="https://www.youtube.com/embed/bX3C-P0zs3Y"
             title="AI Showreel"
             className="w-full h-full"
-            controls
-            autoPlay
-            muted
-            loop
-            playsInline
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowFullScreen
           />
         </motion.div>
       </div>

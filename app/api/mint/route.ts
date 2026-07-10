@@ -33,7 +33,7 @@ export async function POST(request: Request) {
     return NextResponse.json({ success: true, txHash })
   } catch (error) {
     console.error("Minting error:", error)
-    if (error instanceof Error && error.message.includes("Rate limit exceeded")) {
+    if (error.message.includes("Rate limit exceeded")) {
       return NextResponse.json({ error: "Rate limit exceeded" }, { status: 429 })
     }
     return NextResponse.json({ error: "Failed to mint NFT" }, { status: 500 })

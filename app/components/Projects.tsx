@@ -7,23 +7,23 @@ import { Card, CardHeader, CardTitle, CardDescription, CardContent } from "@/com
 
 const projects = [
   {
-    title: "African Film DAO Submissions",
+    title: "Holocene Films IP Marketplace",
     description:
       "Revolutionizing the film industry through tokenization of intellectual property, enabling fractional ownership and transparent royalty distribution",
-    url: "https://afd-submissions.uwu.ai/",
+    url: "https://holoceneipmarketplace.lovable.app/",
     tags: ["Tokenization", "IP", "Film Industry"],
   },
   {
-    title: "Carbon vs Cortex",
-    description: "AI Game that challenges players to navigate a virtual world filled with environmental hazards and opportunities",
-    url: "https://cognitive-league-cmxtc42.public.builtwithrocket.new/#balance",
-    tags: ["AI GameShow", "Film Industry", "Media"],
+    title: "Blockchain Integration",
+    description: "Web3 development and blockchain integration showcase",
+    url: "https://b_i2igibsopyl.v0.build/",
+    tags: ["Blockchain", "Web3", "DApps"],
   },
   {
-    title: "African Traditional Herbs AI Chatbot",
+    title: "Digital Innovation Hub",
     description: "Next-generation digital solutions and technological advancement",
-    url: "https://khwa-ai-research.uwu.ai/",
-    tags: ["Traditional Herbs", "AI", "Chatbot Agents"],
+    url: "https://holoceneai.netlify.app/",
+    tags: ["Innovation", "Tech", "Digital"],
   },
   {
     title: "African Film DAO",
